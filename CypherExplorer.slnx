@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CypherExplorer.Api/CypherExplorer.Api.csproj" />
+    <Project Path="src/CypherExplorer.Application/CypherExplorer.Application.csproj" />
+    <Project Path="src/CypherExplorer.Domain/CypherExplorer.Domain.csproj" />
+    <Project Path="src/CypherExplorer.Infrastructure/CypherExplorer.Infrastructure.csproj" />
+    <Project Path="src/CypherExplorer.Ingestion/CypherExplorer.Ingestion.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CypherExplorer.UnitTests/CypherExplorer.UnitTests.csproj" />
+  </Folder>
+</Solution>
